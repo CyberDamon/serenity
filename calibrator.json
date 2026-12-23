@@ -5,7 +5,7 @@
   "platt_b": 0.0,
   "iso_x": [],
   "iso_y": [],
-  "n_train": 1058,
-  "holdout_brier_identity": 0.2486359773371105,
-  "holdout_brier_model": 0.2776203966005723
+  "n_train": 1062,
+  "holdout_brier_identity": 0.24863983050847457,
+  "holdout_brier_model": 0.31073446327684184
 }
